@@ -1,0 +1,10 @@
+nav {
+    padding-block: 14px;
+    border: 1px solid var(--stroke-color);
+    border-inline: none;
+    
+    ul {
+        display: flex;
+        justify-content: space-between;
+    }
+}
