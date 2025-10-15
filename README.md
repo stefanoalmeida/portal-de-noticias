@@ -2,6 +2,8 @@
 
 Este projeto é um portal de notícias focado em tecnologia, apresentando tendências como Inteligência Artificial, Blockchain, Hologramas, Internet, Vestíveis, Realidade Aumentada e Realidade Virtual.
 
+<img src="assets/project.png">
+
 ## Como executar
 
 1. Clone o repositório.
